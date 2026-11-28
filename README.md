@@ -1,3 +1,7 @@
+![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24636434.svg)
+
+DOI: [10.5281/zenodo.24636434](https://doi.org/10.5281/zenodo.24636434)
+
 # SCaaS component organization and retrieval: experiment code
 
 Code for the empirical study "AI-Assisted/Lightweight Offline Organization and Retrieval of Reusable Software Components" (Ebtessam Desouky). Everything runs on one CPU core with no network, except the one-time download of the bge-small-en-v1.5 model for the optional embedding baseline.
