@@ -1,0 +1,25 @@
+corpora: {"stdlib": [222, 8], "scipy": [283, 12], "pandas": [111, 10], "sklearn": [91, 7]}
+stdlib cls-raw split {"majority": 0.262, "tfidf_centroid": 0.932, "naive_bayes": 0.933, "dbn_tokens": 0.89, "dbn_fusion": 0.262, "dbn_fusion_tokens": 0.913, "dbn_tokens_skip": 0.935, "dbn_fusion_skip": 0.934, "dbn_fusion_tokens_skip": 0.953}
+stdlib cls-raw raw {"naive_bayes": 0.896}
+stdlib cls done 37.1 s
+scipy cls-raw split {"majority": 0.213, "tfidf_centroid": 0.819, "naive_bayes": 0.785, "dbn_tokens": 0.739, "dbn_fusion": 0.213, "dbn_fusion_tokens": 0.768, "dbn_tokens_skip": 0.817, "dbn_fusion_skip": 0.784, "dbn_fusion_tokens_skip": 0.831}
+scipy cls-raw raw {"naive_bayes": 0.778}
+scipy cls done 93.4 s
+pandas cls-raw split {"majority": 0.239, "tfidf_centroid": 0.751, "naive_bayes": 0.767, "dbn_tokens": 0.625, "dbn_fusion": 0.239, "dbn_fusion_tokens": 0.646, "dbn_tokens_skip": 0.766, "dbn_fusion_skip": 0.746, "dbn_fusion_tokens_skip": 0.778}
+pandas cls-raw raw {"naive_bayes": 0.754}
+pandas cls done 36.2 s
+sklearn cls-raw split {"majority": 0.198, "tfidf_centroid": 0.891, "naive_bayes": 0.898, "dbn_tokens": 0.854, "dbn_fusion": 0.198, "dbn_fusion_tokens": 0.859, "dbn_tokens_skip": 0.9, "dbn_fusion_skip": 0.901, "dbn_fusion_tokens_skip": 0.902}
+sklearn cls-raw raw {"naive_bayes": 0.911}
+sklearn cls done 23.6 s
+pandas clustering {"kmeans": 0.616, "fuzzy_randinit_m1.5": 0.252, "fuzzy_randinit_m2.0": 0.273, "fuzzy_randinit_m3.0": 0.314, "fuzzy_kpp_m1.2": 0.649, "fuzzy_kpp_m1.5": 0.537, "fuzzy_kpp_m2.0": 0.307, "fuzzy_kpp_m3.0": 0.292}
+pandas retrieval {"tf": 0.139, "tfidf": 0.368, "lsi": 0.403, "scaas_domain_filter": 0.296} 32
+pandas clu+ret done 1.3 s
+sklearn clustering {"kmeans": 0.639, "fuzzy_randinit_m1.5": 0.274, "fuzzy_randinit_m2.0": 0.349, "fuzzy_randinit_m3.0": 0.405, "fuzzy_kpp_m1.2": 0.751, "fuzzy_kpp_m1.5": 0.493, "fuzzy_kpp_m2.0": 0.478, "fuzzy_kpp_m3.0": 0.465}
+sklearn retrieval {"tf": 0.299, "tfidf": 0.486, "lsi": 0.461, "scaas_domain_filter": 0.317} 29
+sklearn clu+ret done 0.9 s
+stdlib ablations core done 130.2 s
+scipy ablations core done 114.6 s
+svd sweep done
+retrieval sweep done
+convergence done
+ALL DONE 444.8 s
