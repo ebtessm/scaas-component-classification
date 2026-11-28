@@ -13,6 +13,14 @@ Code for the empirical study "AI-Assisted/Lightweight Offline Organization and R
 | `bge_experiment.py` | Offline embedding baseline (Table 5): bge-small-en-v1.5 + logistic regression |
 | `results/`, `results2/`, `results_bge/` | Output of the runs described below |
 
+## Corpora
+
+`corpora/` holds the 707 component files used in every experiment: unmodified copies of Python 3.10.12 standard-library modules, SciPy 1.15.3, pandas 2.3.3 and scikit-learn 1.7.2, with a manifest of SHA-256 hashes and the upstream license file for each library. See `corpora/README.md` for the sampling rules and the file counts per domain.
+
+```
+python corpora/verify_corpora.py     # check all 707 files against corpora/MANIFEST.csv
+```
+
 ## Environment used for the reported numbers
 Python 3.10.12, numpy 2.2.6, pandas 2.3.3, scikit-learn 1.7.2, SciPy 1.15.3 (the paper does not state the SciPy version; corpus sizes match the paper with 1.15.3). The corpora are built from the installed library source (Python standard library, SciPy, pandas, scikit-learn), so other versions can change the file sets and therefore the numbers. Test directories are excluded; the package is the domain label.
 
@@ -34,4 +42,4 @@ Re-running `experiments.py` and `experiments2.py` in the environment above repro
 The DBN hyper-parameters were chosen on one fold of corpus A that is part of the evaluation (stated in the paper). Folds overlap across repetitions, so fold results are not independent.
 
 ## License
-MIT, see `LICENSE`.
+MIT for the code in this repository, see `LICENSE`. The files under `corpora/` keep their own upstream licenses; see `corpora/README.md`.
