@@ -1,0 +1,724 @@
+{
+ "stdlib": {
+  "domains": {
+   "asyncio": {
+    "precision": 0.93,
+    "recall": 0.92,
+    "f1": 0.925,
+    "support_per_fold_avg": 5.8
+   },
+   "distutils": {
+    "precision": 0.977,
+    "recall": 0.894,
+    "f1": 0.933,
+    "support_per_fold_avg": 9.4
+   },
+   "email": {
+    "precision": 0.851,
+    "recall": 1.0,
+    "f1": 0.92,
+    "support_per_fold_avg": 4.2
+   },
+   "importlib": {
+    "precision": 0.87,
+    "recall": 0.833,
+    "f1": 0.851,
+    "support_per_fold_avg": 3.2
+   },
+   "lib2to3": {
+    "precision": 0.977,
+    "recall": 0.971,
+    "f1": 0.974,
+    "support_per_fold_avg": 11.6
+   },
+   "multiprocessing": {
+    "precision": 0.904,
+    "recall": 1.0,
+    "f1": 0.95,
+    "support_per_fold_avg": 4.4
+   },
+   "unittest": {
+    "precision": 0.794,
+    "recall": 0.75,
+    "f1": 0.771,
+    "support_per_fold_avg": 2.4
+   },
+   "xml": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support_per_fold_avg": 3.4
+   }
+  },
+  "confusion": [
+   [
+    5.33,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    0.27,
+    0.0
+   ],
+   [
+    0.07,
+    8.4,
+    0.4,
+    0.2,
+    0.27,
+    0.0,
+    0.07,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    4.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.2,
+    2.67,
+    0.0,
+    0.2,
+    0.13,
+    0.0
+   ],
+   [
+    0.0,
+    0.2,
+    0.13,
+    0.0,
+    11.27,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.4,
+    0.0,
+    0.0
+   ],
+   [
+    0.33,
+    0.0,
+    0.0,
+    0.2,
+    0.0,
+    0.07,
+    1.8,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.4
+   ]
+  ],
+  "dom_order": [
+   "asyncio",
+   "distutils",
+   "email",
+   "importlib",
+   "lib2to3",
+   "multiprocessing",
+   "unittest",
+   "xml"
+  ]
+ },
+ "scipy": {
+  "domains": {
+   "fft": {
+    "precision": 0.931,
+    "recall": 0.818,
+    "f1": 0.871,
+    "support_per_fold_avg": 2.2
+   },
+   "integrate": {
+    "precision": 0.759,
+    "recall": 0.367,
+    "f1": 0.494,
+    "support_per_fold_avg": 4.0
+   },
+   "interpolate": {
+    "precision": 0.694,
+    "recall": 0.756,
+    "f1": 0.723,
+    "support_per_fold_avg": 3.0
+   },
+   "io": {
+    "precision": 0.837,
+    "recall": 0.976,
+    "f1": 0.901,
+    "support_per_fold_avg": 2.8
+   },
+   "linalg": {
+    "precision": 0.753,
+    "recall": 0.889,
+    "f1": 0.815,
+    "support_per_fold_avg": 4.8
+   },
+   "ndimage": {
+    "precision": 1.0,
+    "recall": 0.778,
+    "f1": 0.875,
+    "support_per_fold_avg": 1.8
+   },
+   "optimize": {
+    "precision": 0.812,
+    "recall": 0.889,
+    "f1": 0.849,
+    "support_per_fold_avg": 12.0
+   },
+   "signal": {
+    "precision": 0.647,
+    "recall": 0.863,
+    "f1": 0.739,
+    "support_per_fold_avg": 3.4
+   },
+   "sparse": {
+    "precision": 0.856,
+    "recall": 0.728,
+    "f1": 0.787,
+    "support_per_fold_avg": 7.6
+   },
+   "spatial": {
+    "precision": 0.385,
+    "recall": 0.208,
+    "f1": 0.27,
+    "support_per_fold_avg": 1.6
+   },
+   "special": {
+    "precision": 0.671,
+    "recall": 0.681,
+    "f1": 0.676,
+    "support_per_fold_avg": 4.8
+   },
+   "stats": {
+    "precision": 0.835,
+    "recall": 0.899,
+    "f1": 0.866,
+    "support_per_fold_avg": 8.6
+   }
+  },
+  "confusion": [
+   [
+    1.8,
+    0.07,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    0.0,
+    0.07,
+    0.07
+   ],
+   [
+    0.0,
+    1.47,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.47,
+    0.2,
+    0.0,
+    0.0,
+    0.8,
+    0.07
+   ],
+   [
+    0.0,
+    0.07,
+    2.27,
+    0.0,
+    0.0,
+    0.0,
+    0.13,
+    0.2,
+    0.2,
+    0.13,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    2.73,
+    0.0,
+    0.0,
+    0.0,
+    0.07,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.07,
+    0.0,
+    4.27,
+    0.0,
+    0.13,
+    0.13,
+    0.2,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    0.2
+   ],
+   [
+    0.07,
+    0.13,
+    0.13,
+    0.2,
+    0.2,
+    0.0,
+    10.67,
+    0.2,
+    0.13,
+    0.0,
+    0.07,
+    0.2
+   ],
+   [
+    0.0,
+    0.0,
+    0.07,
+    0.0,
+    0.13,
+    0.0,
+    0.0,
+    2.93,
+    0.0,
+    0.07,
+    0.2,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.13,
+    0.2,
+    0.67,
+    0.0,
+    0.67,
+    0.07,
+    5.53,
+    0.33,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.2,
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.47,
+    0.0,
+    0.33,
+    0.07,
+    0.33
+   ],
+   [
+    0.07,
+    0.2,
+    0.33,
+    0.13,
+    0.0,
+    0.0,
+    0.07,
+    0.07,
+    0.0,
+    0.0,
+    3.27,
+    0.67
+   ],
+   [
+    0.0,
+    0.0,
+    0.07,
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.2,
+    0.2,
+    0.0,
+    0.2,
+    7.73
+   ]
+  ],
+  "dom_order": [
+   "fft",
+   "integrate",
+   "interpolate",
+   "io",
+   "linalg",
+   "ndimage",
+   "optimize",
+   "signal",
+   "sparse",
+   "spatial",
+   "special",
+   "stats"
+  ]
+ },
+ "pandas": {
+  "domains": {
+   "array_algos": {
+    "precision": 0.9,
+    "recall": 0.375,
+    "f1": 0.529,
+    "support_per_fold_avg": 1.6
+   },
+   "arrays": {
+    "precision": 0.8,
+    "recall": 0.667,
+    "f1": 0.727,
+    "support_per_fold_avg": 5.2
+   },
+   "computation": {
+    "precision": 0.893,
+    "recall": 0.833,
+    "f1": 0.862,
+    "support_per_fold_avg": 2.0
+   },
+   "dtypes": {
+    "precision": 0.538,
+    "recall": 0.778,
+    "f1": 0.636,
+    "support_per_fold_avg": 1.8
+   },
+   "excel": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support_per_fold_avg": 1.8
+   },
+   "formats": {
+    "precision": 0.878,
+    "recall": 1.0,
+    "f1": 0.935,
+    "support_per_fold_avg": 2.4
+   },
+   "groupby": {
+    "precision": 0.944,
+    "recall": 0.708,
+    "f1": 0.81,
+    "support_per_fold_avg": 1.6
+   },
+   "indexes": {
+    "precision": 0.696,
+    "recall": 0.821,
+    "f1": 0.753,
+    "support_per_fold_avg": 2.6
+   },
+   "internals": {
+    "precision": 0.727,
+    "recall": 1.0,
+    "f1": 0.842,
+    "support_per_fold_avg": 1.6
+   },
+   "reshape": {
+    "precision": 0.538,
+    "recall": 0.583,
+    "f1": 0.56,
+    "support_per_fold_avg": 1.6
+   }
+  },
+  "confusion": [
+   [
+    0.6,
+    0.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.6,
+    0.0
+   ],
+   [
+    0.0,
+    3.47,
+    0.0,
+    0.93,
+    0.0,
+    0.0,
+    0.0,
+    0.4,
+    0.0,
+    0.4
+   ],
+   [
+    0.0,
+    0.0,
+    1.67,
+    0.2,
+    0.0,
+    0.13,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.2,
+    0.0,
+    1.4,
+    0.0,
+    0.0,
+    0.0,
+    0.13,
+    0.0,
+    0.07
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.8,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.07,
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    1.13,
+    0.13,
+    0.0,
+    0.07
+   ],
+   [
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.13,
+    0.0,
+    0.27
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.6,
+    0.0
+   ],
+   [
+    0.0,
+    0.07,
+    0.0,
+    0.07,
+    0.0,
+    0.2,
+    0.07,
+    0.27,
+    0.0,
+    0.93
+   ]
+  ],
+  "dom_order": [
+   "array_algos",
+   "arrays",
+   "computation",
+   "dtypes",
+   "excel",
+   "formats",
+   "groupby",
+   "indexes",
+   "internals",
+   "reshape"
+  ]
+ },
+ "sklearn": {
+  "domains": {
+   "cluster": {
+    "precision": 0.714,
+    "recall": 0.972,
+    "f1": 0.824,
+    "support_per_fold_avg": 2.4
+   },
+   "datasets": {
+    "precision": 1.0,
+    "recall": 0.923,
+    "f1": 0.96,
+    "support_per_fold_avg": 2.6
+   },
+   "decomposition": {
+    "precision": 0.892,
+    "recall": 1.0,
+    "f1": 0.943,
+    "support_per_fold_avg": 2.2
+   },
+   "ensemble": {
+    "precision": 0.9,
+    "recall": 0.923,
+    "f1": 0.911,
+    "support_per_fold_avg": 2.6
+   },
+   "linear_model": {
+    "precision": 0.944,
+    "recall": 0.944,
+    "f1": 0.944,
+    "support_per_fold_avg": 3.6
+   },
+   "metrics": {
+    "precision": 1.0,
+    "recall": 0.756,
+    "f1": 0.861,
+    "support_per_fold_avg": 3.0
+   },
+   "neighbors": {
+    "precision": 0.87,
+    "recall": 0.741,
+    "f1": 0.8,
+    "support_per_fold_avg": 1.8
+   }
+  },
+  "confusion": [
+   [
+    2.33,
+    0.0,
+    0.07,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.2,
+    2.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    2.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.07,
+    0.0,
+    0.0,
+    2.4,
+    0.13,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    3.4,
+    0.0,
+    0.0
+   ],
+   [
+    0.4,
+    0.0,
+    0.0,
+    0.07,
+    0.07,
+    2.27,
+    0.2
+   ],
+   [
+    0.27,
+    0.0,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    1.33
+   ]
+  ],
+  "dom_order": [
+   "cluster",
+   "datasets",
+   "decomposition",
+   "ensemble",
+   "linear_model",
+   "metrics",
+   "neighbors"
+  ]
+ }
+}
